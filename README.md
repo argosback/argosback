@@ -23,26 +23,29 @@ class Argos:
 
 <div align="center">
 
-`[ Operating Systems ]`
+`[ operating systems ]`
 
 <img src="https://skillicons.dev/icons?i=linux,apple,bsd,windows&theme=dark" />
+<br/>
 
 `[ languages ]`
 
 <img src="https://skillicons.dev/icons?i=bash,php,python,js,nodejs,go&theme=dark" />
+<br/>
 
 `[ infrastructure & cloud ]`
 
 <img src="https://skillicons.dev/icons?i=docker,aws,terraform&theme=dark" />
+<br/>
 
 `[ source code managers ]`
 
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket&theme=dark" />
+<br/>
 
 `[ data ]`
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&theme=dark" />
-
 </div>
 
 ---
@@ -58,14 +61,14 @@ class Argos:
 ```
 Lightweight secrets manager inspired by
 HashiCorp Vault. Self-hosted, multi-backend,
-Flask-powered with Docker + AWS support.
+Flask-powered.
 ```
 
-`Python` `Flask` `SQLAlchemy` `Docker` `AWS`
+`Python` `Flask` `Docker` `AWS`
 
 <br/>
 
-**`⚡`** &nbsp;[**pulsar**](https://github.com/fayrus/pulsar) &nbsp;·&nbsp; `fayrus`
+**`⚡`** &nbsp;[**pulsar**](https://github.com/fayrus/pulsar) &nbsp;·&nbsp; `fayrus` (comming soon)
 
 ```
 Watches AWS Secrets Manager for changes and
@@ -84,7 +87,6 @@ Runs as Lambda or one-shot CLI. Distroless.
 Maintained fork of gliderlabs/registrator.
 Auto-registers Docker containers with service
 registries on start/stop.
-Multi-arch: linux/amd64 + linux/arm64.
 ```
 
 `Go` `Docker` `Consul` `etcd` `CoreDNS`
