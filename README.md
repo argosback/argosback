@@ -8,9 +8,8 @@ class Argos:
 
     def current_work(self):
         return {
-            "canopus":     "Lightweight secrets manager",
-            "pulsar":      "AWS Secrets Manager → ECS auto-redeployment",
             "registrator": "Docker service registry bridge (maintained fork)",
+            "syncret":     "AWS Secrets Manager changes → dependent secrets & ECS redeploys",
         }
 
     def reach_me(self):
@@ -30,12 +29,12 @@ class Argos:
 
 `[ languages ]`
 
-<img src="https://skillicons.dev/icons?i=bash,php,python,js,nodejs,go&theme=dark" />
+<img src="https://skillicons.dev/icons?i=go,bash,python,php,js,nodejs&theme=dark" />
 <br/>
 
 `[ infrastructure & cloud ]`
 
-<img src="https://skillicons.dev/icons?i=docker,aws,terraform&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,aws,terraform,githubactions&theme=dark" />
 <br/>
 
 `[ source code managers ]`
@@ -56,41 +55,41 @@ class Argos:
 <tr>
 <td width="50%" valign="top">
 
-**`🔐`** &nbsp;[**canopus**](https://github.com/argosback/canopus) &nbsp;·&nbsp; `argosback`
-
-```
-Lightweight secrets manager inspired by
-HashiCorp Vault. Self-hosted, multi-backend,
-Flask-powered.
-```
-
-`Python` `Flask` `Docker` `AWS`
-
-<br/>
-
-**`⚡`** &nbsp;[**pulsar**](https://github.com/fayrus/pulsar) &nbsp;·&nbsp; `fayrus` (comming soon)
-
-```
-Watches AWS Secrets Manager for changes and
-force-redeploys ECS services automatically.
-Runs as Lambda or one-shot CLI. Distroless.
-```
-
-`Go` `Lambda` `ECS` `EventBridge` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
 **`🔗`** &nbsp;[**registrator**](https://github.com/fayrus/registrator) &nbsp;·&nbsp; `fayrus`
 
 ```
 Maintained fork of gliderlabs/registrator.
 Auto-registers Docker containers with service
-registries on start/stop.
+registries on start/stop. Multi-arch images,
+scanned before every release.
 ```
 
-`Go` `Docker` `Consul` `etcd` `CoreDNS`
+`Go` `Docker` `Consul` `etcd` `CoreDNS` `ZooKeeper`
+
+[`playground`](https://github.com/fayrus/registrator-playground) · [`good first issues`](https://github.com/fayrus/registrator/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
+</td>
+<td width="50%" valign="top">
+
+**`⚡`** &nbsp;[**syncret**](https://github.com/fayrus/syncret) &nbsp;·&nbsp; `fayrus`
+
+```
+Reacts to AWS Secrets Manager rotations and
+changes: syncs dependent secrets, redeploys
+ECS services, notifies Google Chat or Slack.
+Runs as a minimal Lambda container.
+```
+
+`Go` `Lambda` `Secrets Manager` `ECS` `EventBridge`
+
+[`playground`](https://github.com/fayrus/syncret-playground)
 
 </td>
 </tr>
 </table>
+
+---
+
+## `$ git log --contributors`
+
+Contributions are welcome. Issues labeled [`good first issue`](https://github.com/fayrus/registrator/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [`help wanted`](https://github.com/fayrus/registrator/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) in registrator describe exactly what to change and how to test it.
